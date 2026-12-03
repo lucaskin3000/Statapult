@@ -1,2 +1,2 @@
 # Statapult
-Kill the enemy
+Goal Target: 30 in
